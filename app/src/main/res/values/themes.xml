@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.SevaDarshan" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FFFFF8F2</item>
+        <item name="android:navigationBarColor">#FFFFFFFF</item>
+    </style>
+</resources>

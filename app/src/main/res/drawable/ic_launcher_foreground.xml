@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer golden mandala ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z"
+        android:strokeColor="#FFFFE082"
+        android:strokeWidth="2.5" />
+    <!-- Sacred lotus petals -->
+    <path
+        android:fillColor="#FFFFCA28"
+        android:pathData="M54,30 C60,40 60,52 54,60 C48,52 48,40 54,30 Z" />
+    <path
+        android:fillColor="#FFFFE082"
+        android:pathData="M54,60 C46,56 36,48 34,38 C42,40 49,49 54,60 Z" />
+    <path
+        android:fillColor="#FFFFE082"
+        android:pathData="M54,60 C62,56 72,48 74,38 C66,40 59,49 54,60 Z" />
+    <!-- Diya / Bowl base -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M34,63 L74,63 C70,74 62,78 54,78 C46,78 38,74 34,63 Z" />
+    <!-- Warm inner flame dot -->
+    <path
+        android:fillColor="#FFFF6F00"
+        android:pathData="M54,44 A4,4 0 1,1 53.99,44 Z" />
+</vector>
